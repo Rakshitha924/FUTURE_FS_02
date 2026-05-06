@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55);
+  min-height: 100vh;
+  color: white;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 40px;
+  color: #ffd700;
+}
+
+.form {
+  background: white;
+  color: black;
+  max-width: 450px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+input,
+textarea,
+select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #141e30;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #243b55;
+}
+
+.lead-list {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #141e30;
+}
+
+.card p {
+  margin: 8px 0;
+}
+
+.status {
+  background: #ffd700;
+  color: black;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-left: 5px;
+  font-weight: bold;
+}
+
+.card h2 {
+  color: #243b55;
+  margin-bottom: 15px;
+}
+
+.card p {
+  line-height: 1.8;
+}
